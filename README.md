@@ -1,4 +1,4 @@
-# EcoClothes
+# EcoClothes, tienda online
 
 [![Tecnologías](https://skillicons.dev/icons?i=html,css,js)](https://skillicons.dev)
 
@@ -35,7 +35,7 @@ Es un sitio estático: abre `inicio.html` en el navegador.
 | `carrito.js, pagar.html, pedido.html` | Carrito, pago y confirmación |
 | `memoria_proyecto.pdf` | Memoria del proyecto |
 | `enunciado.pdf` | Especificación del proyecto |
-| `docs/` | Capturas del README |
+| `docs/` | Capturas del README, hechas con la web abierta en local |
 
 ---
 
