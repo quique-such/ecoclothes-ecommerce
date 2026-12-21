@@ -34,7 +34,6 @@ Es un sitio estático: abre `inicio.html` en el navegador.
 | `ProductosWebs/` | Ficha de cada producto |
 | `carrito.js, pagar.html, pedido.html` | Carrito, pago y confirmación |
 | `memoria_proyecto.pdf` | Memoria del proyecto |
-| `enunciado.pdf` | Especificación del proyecto |
 | `docs/` | Capturas del README, hechas con la web abierta en local |
 
 ---
